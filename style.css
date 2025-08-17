@@ -1,0 +1,110 @@
+.nana{
+    background: linear-gradient(to right , #f9a8d4 , #d8b4fe , #fcd34d);
+    opacity: 95%;
+    font-weight: bold;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 20px;
+}
+
+.intro_section{
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.navigation_links{
+    display: flex ;
+    gap: 20%;
+}
+
+.tog{
+    position: absolute;
+    left:85%;
+}
+
+.mainSec{
+    background: linear-gradient(135deg, #fbcfe8 20%, #e9d5ff 50%, #fff7ed 90%);
+    margin-top: 0;
+    color: #333;
+    min-height: 100vh;
+    padding: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.shadow{
+    margin-top: 50px;
+    transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+.shadow:hover{
+    transform: rotate(1deg) scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.animat{
+    animation: floating 3s ease-in-out infinite;
+}
+.animatio{
+    animation: card 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0% {transform: translateY(0px) translateX(0px) }
+    25% {transform: translateY(-5px) translateX(-2px)}
+    50% {transform: translateY(-2px) translateX(2px)}
+    75% {transform: translateY(5px) translateX(-3px)}
+    100% {transform: translateY(0px) translateX(0px)}
+}
+
+@keyframes card {
+    0% {transform: translateY(0px) translateX(0px) }
+    25% {transform: translateY(5px) translateX(2px)}
+    50% {transform: translateY(2px) translateX(-2px)}
+    75% {transform: translateY(-5px) translateX(3px)}
+    100% {transform: translateY(0px) translateX(0px)}
+}
+
+.h1styling{
+    text-align: center; 
+    margin: 20px; 
+    font-weight: bold;
+    animation: shining 6s infinite;
+    color: #9333ea;
+    font-size: 2.2rem;
+}
+
+h6{
+    font-size: larger;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-left: 4px solid #f9a8d4 ;
+    padding-left: 6px;
+    color: #555;
+}
+
+.madebyilyassemargin{
+    margin-left: 85%;
+    color: #a78bfa;
+    font-size: 0.9rem;
+}
+
+@keyframes shining {
+    0%, 40%, 80%, 100%{
+        text-shadow: none; 
+    } 
+    20%, 60%, 81% {
+        text-shadow: 0 0 8px #fff,
+                     0 0 15px #fff,
+                     0 0 25px #f9a8d4,
+                     0 0 35px #d8b4fe,
+                     0 0 45px #fcd34d;
+    }
+}
+
+@media screen and (max-width:780px){
+    .madebyilyassemargin{
+        margin-left: 50%;   
+    }
+}
